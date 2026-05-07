@@ -1,0 +1,88 @@
+BL51 BANKED LINKER/LOCATER V6.22                                                        03/16/2026  19:12:37  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22, INVOKED BY:
+D:\KEIL5\C51\BIN\BL51.EXE .\Objects\demo.obj TO .\Objects\project PRINT (.\Listings\project.m51)
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  .\Objects\demo.obj (DEMO)
+  D:\KEIL5\C51\LIB\C51S.LIB (?C_STARTUP)
+
+
+LINK MAP OF MODULE:  .\Objects\project (DEMO)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            IDATA   0008H     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+            CODE    0003H     001DH     UNIT         ?PR?DELAY?DEMO
+            CODE    0020H     000CH     UNIT         ?C_C51STARTUP
+            CODE    002CH     0009H     UNIT         ?PR?MAIN?DEMO
+
+
+
+OVERLAY MAP OF MODULE:   .\Objects\project (DEMO)
+
+
+SEGMENT
+  +--> CALLED SEGMENT
+---------------------
+?C_C51STARTUP
+  +--> ?PR?MAIN?DEMO
+
+?PR?MAIN?DEMO
+  +--> ?PR?DELAY?DEMO
+
+
+
+SYMBOL TABLE OF MODULE:  .\Objects\project (DEMO)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        DEMO
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0090H         PUBLIC        P1
+  C:0003H         PUBLIC        delay
+  C:002CH         PUBLIC        main
+  B:0090H.0       PUBLIC        led
+  -------         PROC          DELAY
+  -------         DO            
+  D:0004H         SYMBOL        i
+BL51 BANKED LINKER/LOCATER V6.22                                                      03/16/2026  19:12:37  PAGE 2
+
+
+  D:0006H         SYMBOL        j
+  -------         ENDDO         
+  C:0003H         LINE#         5
+  C:0003H         LINE#         6
+  C:0003H         LINE#         8
+  C:0006H         LINE#         9
+  C:0009H         LINE#         10
+  C:0009H         LINE#         12
+  C:001FH         LINE#         13
+  -------         ENDPROC       DELAY
+  -------         PROC          MAIN
+  C:002CH         LINE#         15
+  C:002CH         LINE#         16
+  C:002CH         LINE#         17
+  C:002CH         LINE#         18
+  C:002CH         LINE#         19
+  C:002EH         LINE#         20
+  C:0031H         LINE#         21
+  C:0033H         LINE#         22
+  -------         ENDPROC       MAIN
+  -------         ENDMOD        DEMO
+
+Program Size: data=9.0 xdata=0 code=53
+LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

@@ -1,0 +1,6 @@
+".\Objects\project.obj",
+".\Objects\Delay.obj",
+".\Objects\LCD1602.obj",
+".\Objects\MatrixKey.obj" 
+TO ".\Objects\Project_00" 
+PRINT(".\Listings\Project_00.m51")
